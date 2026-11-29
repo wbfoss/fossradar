@@ -5,7 +5,7 @@
       "login": "khuzema786",
       "avatar_url": "https://avatars.githubusercontent.com/u/38260510?v=4",
       "html_url": "https://github.com/khuzema786",
-      "contributions": 809
+      "contributions": 811
     },
     {
       "login": "hkmangla",
@@ -73,21 +73,21 @@
     "forks": 407,
     "watchers": 16,
     "open_issues": 1413,
-    "size": 942098,
+    "size": 942368,
     "created_at": "2023-02-14T09:56:25Z",
     "updated_at": "2026-11-26T12:59:20Z",
-    "pushed_at": "2026-11-28T08:34:47Z",
+    "pushed_at": "2026-11-29T09:45:09Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 28482012,
+    "Haskell": 28488853,
     "Python": 1155717,
     "TypeScript": 665662,
     "Dhall": 286263,
     "Shell": 221904,
-    "Nix": 219527,
+    "Nix": 220008,
     "CSS": 148467,
     "HTML": 143463,
     "PLpgSQL": 95255,
@@ -95,5 +95,5 @@
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-11-28T10:07:07.711Z"
+  "updated_at": "2026-11-29T10:08:39.486Z"
 }
