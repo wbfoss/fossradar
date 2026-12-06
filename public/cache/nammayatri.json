@@ -17,7 +17,7 @@
       "login": "witcher-shailesh",
       "avatar_url": "https://avatars.githubusercontent.com/u/62455315?v=4",
       "html_url": "https://github.com/witcher-shailesh",
-      "contributions": 475
+      "contributions": 476
     },
     {
       "login": "0utkarsh",
@@ -70,23 +70,23 @@
     "docs_url": "https://github.com/nammayatri/nammayatri/tree/main/docs"
   },
   "stats": {
-    "forks": 415,
+    "forks": 417,
     "watchers": 16,
-    "open_issues": 1426,
-    "size": 945310,
+    "open_issues": 1429,
+    "size": 945888,
     "created_at": "2023-02-14T09:56:25Z",
     "updated_at": "2026-12-04T11:31:38Z",
-    "pushed_at": "2026-12-05T09:59:43Z",
+    "pushed_at": "2026-12-06T07:44:23Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 28955203,
-    "Python": 1207933,
+    "Haskell": 28960042,
+    "Python": 1208191,
     "TypeScript": 665662,
     "Dhall": 312106,
-    "Shell": 230225,
+    "Shell": 232061,
     "Nix": 219919,
     "CSS": 148467,
     "HTML": 143463,
@@ -95,5 +95,5 @@
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-05T10:29:50.868Z"
+  "updated_at": "2026-12-06T10:11:04.778Z"
 }
