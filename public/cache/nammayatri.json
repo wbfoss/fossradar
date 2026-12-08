@@ -5,7 +5,7 @@
       "login": "khuzema786",
       "avatar_url": "https://avatars.githubusercontent.com/u/38260510?v=4",
       "html_url": "https://github.com/khuzema786",
-      "contributions": 823
+      "contributions": 824
     },
     {
       "login": "hkmangla",
@@ -70,30 +70,30 @@
     "docs_url": "https://github.com/nammayatri/nammayatri/tree/main/docs"
   },
   "stats": {
-    "forks": 413,
+    "forks": 412,
     "watchers": 16,
-    "open_issues": 1428,
-    "size": 948560,
+    "open_issues": 1424,
+    "size": 947060,
     "created_at": "2023-02-14T09:56:25Z",
-    "updated_at": "2026-12-06T13:00:31Z",
-    "pushed_at": "2026-12-07T11:15:17Z",
+    "updated_at": "2026-12-07T11:27:42Z",
+    "pushed_at": "2026-12-08T12:57:30Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 29125409,
-    "Python": 1219512,
-    "TypeScript": 665662,
-    "Dhall": 312106,
+    "Haskell": 29357370,
+    "Python": 1220761,
+    "TypeScript": 667442,
+    "Dhall": 313621,
     "Shell": 235223,
-    "Nix": 219919,
+    "Nix": 220040,
     "CSS": 148467,
     "HTML": 143463,
-    "PLpgSQL": 95255,
+    "PLpgSQL": 96541,
     "JavaScript": 17977,
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-07T11:19:03.558Z"
+  "updated_at": "2026-12-08T13:02:52.000Z"
 }
