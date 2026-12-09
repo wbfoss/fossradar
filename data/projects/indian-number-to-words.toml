@@ -6,6 +6,8 @@ website = "https://theomnikit.com/money/number-to-words-converter"
 primary_lang = "TypeScript"
 license = "MIT"
 
+location_city = "Mumbai"
+location_indian_state = "Maharashtra"
 looking_for_contributors = false
 
 added_at = "2026-12-09"
