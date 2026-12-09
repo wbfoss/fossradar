@@ -1,0 +1,17 @@
+name = "indian-number-to-words"
+slug = "indian-number-to-words"
+short_desc = "Numbers and rupee amounts in words with lakh/crore grouping, in English, Hindi, Marathi, Gujarati, Tamil, Bengali, Telugu, Kannada and Malayalam."
+repo = "https://github.com/saifdeveloper386/indian-number-to-words"
+website = "https://theomnikit.com/money/number-to-words-converter"
+primary_lang = "TypeScript"
+license = "MIT"
+
+location_city = "Mumbai"
+location_indian_state = "Maharashtra"
+looking_for_contributors = false
+
+added_at = "2026-12-09"
+category = "libraries-frameworks"
+india_connection = "community"
+india_connection_details = "Writes rupee amounts and lakh/crore numbers in nine Indian languages."
+tags = ["library", "javascript", "typescript"]
