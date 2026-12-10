@@ -11,7 +11,7 @@
       "login": "hkmangla",
       "avatar_url": "https://avatars.githubusercontent.com/u/15854798?v=4",
       "html_url": "https://github.com/hkmangla",
-      "contributions": 741
+      "contributions": 746
     },
     {
       "login": "witcher-shailesh",
@@ -23,13 +23,13 @@
       "login": "0utkarsh",
       "avatar_url": "https://avatars.githubusercontent.com/u/33424495?v=4",
       "html_url": "https://github.com/0utkarsh",
-      "contributions": 434
+      "contributions": 435
     },
     {
       "login": "piyushKumar-1",
       "avatar_url": "https://avatars.githubusercontent.com/u/54761970?v=4",
       "html_url": "https://github.com/piyushKumar-1",
-      "contributions": 369
+      "contributions": 370
     },
     {
       "login": "vijaygupta18",
@@ -47,7 +47,7 @@
       "login": "RitikaHanish",
       "avatar_url": "https://avatars.githubusercontent.com/u/34735504?v=4",
       "html_url": "https://github.com/RitikaHanish",
-      "contributions": 338
+      "contributions": 339
     },
     {
       "login": "roman-bodavskiy",
@@ -70,30 +70,30 @@
     "docs_url": "https://github.com/nammayatri/nammayatri/tree/main/docs"
   },
   "stats": {
-    "forks": 412,
+    "forks": 413,
     "watchers": 16,
-    "open_issues": 1425,
-    "size": 950248,
+    "open_issues": 1438,
+    "size": 948466,
     "created_at": "2023-02-14T09:56:25Z",
-    "updated_at": "2026-12-07T11:27:42Z",
-    "pushed_at": "2026-12-09T14:32:38Z",
+    "updated_at": "2026-12-10T14:03:20Z",
+    "pushed_at": "2026-12-10T16:25:39Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 29891436,
+    "Haskell": 29933387,
     "Python": 1225323,
     "TypeScript": 667442,
-    "Dhall": 313628,
-    "Shell": 235523,
+    "Dhall": 313760,
+    "Shell": 235315,
     "Nix": 220651,
     "CSS": 148467,
     "HTML": 143463,
-    "PLpgSQL": 111095,
+    "PLpgSQL": 108470,
     "JavaScript": 17977,
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-09T14:37:48.361Z"
+  "updated_at": "2026-12-10T16:42:58.963Z"
 }
