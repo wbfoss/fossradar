@@ -58,7 +58,7 @@
     "docs_url": "https://github.com/publicmap/amche-atlas/tree/main/docs"
   },
   "stats": {
-    "forks": 11,
+    "forks": 12,
     "watchers": 1,
     "open_issues": 81,
     "size": 50831,
@@ -75,5 +75,5 @@
     "Python": 153286,
     "CSS": 138447
   },
-  "updated_at": "2026-12-12T16:45:31.884Z"
+  "updated_at": "2026-12-13T15:49:02.763Z"
 }
