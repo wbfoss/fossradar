@@ -50,7 +50,7 @@
   },
   "documentation": {},
   "stats": {
-    "forks": 143,
+    "forks": 144,
     "watchers": 16,
     "open_issues": 18,
     "size": 4276,
@@ -68,5 +68,5 @@
     "Perl": 3824,
     "Dockerfile": 626
   },
-  "updated_at": "2026-12-14T17:09:58.254Z"
+  "updated_at": "2026-12-15T21:29:45.162Z"
 }
