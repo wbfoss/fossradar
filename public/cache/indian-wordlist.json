@@ -26,6 +26,12 @@
       "contributions": 2
     },
     {
+      "login": "as-mtg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369873731?v=4",
+      "html_url": "https://github.com/as-mtg",
+      "contributions": 2
+    },
+    {
       "login": "mehul0007-ext",
       "avatar_url": "https://avatars.githubusercontent.com/u/70649967?v=4",
       "html_url": "https://github.com/mehul0007-ext",
@@ -54,12 +60,6 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/77447354?v=4",
       "html_url": "https://github.com/dragothedrago",
       "contributions": 1
-    },
-    {
-      "login": "kap11777",
-      "avatar_url": "https://avatars.githubusercontent.com/u/43681322?v=4",
-      "html_url": "https://github.com/kap11777",
-      "contributions": 1
     }
   ],
   "installation": {
@@ -83,5 +83,5 @@
     "Shell": 1138,
     "Makefile": 305
   },
-  "updated_at": "2026-12-15T21:29:42.303Z"
+  "updated_at": "2026-12-16T13:22:47.206Z"
 }
