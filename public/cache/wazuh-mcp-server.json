@@ -71,7 +71,7 @@
     "changelog_url": "https://github.com/gensecaihq/Wazuh-MCP-Server/blob/main/CHANGELOG.md"
   },
   "stats": {
-    "forks": 78,
+    "forks": 79,
     "watchers": 12,
     "open_issues": 2,
     "size": 3214,
@@ -88,5 +88,5 @@
     "Dockerfile": 5168,
     "Batchfile": 735
   },
-  "updated_at": "2026-12-16T13:24:40.624Z"
+  "updated_at": "2026-12-17T08:20:45.295Z"
 }

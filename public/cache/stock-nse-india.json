@@ -52,7 +52,7 @@
     "docs_url": "https://github.com/hi-imcodeman/stock-nse-india/tree/main/docs"
   },
   "stats": {
-    "forks": 120,
+    "forks": 121,
     "watchers": 10,
     "open_issues": 30,
     "size": 1819,
@@ -69,5 +69,5 @@
     "Dockerfile": 269,
     "Shell": 69
   },
-  "updated_at": "2026-12-16T13:24:10.716Z"
+  "updated_at": "2026-12-17T08:20:10.391Z"
 }
