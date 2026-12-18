@@ -5,13 +5,13 @@
       "login": "alokemajumder",
       "avatar_url": "https://avatars.githubusercontent.com/u/26596583?v=4",
       "html_url": "https://github.com/alokemajumder",
-      "contributions": 305
+      "contributions": 314
     },
     {
       "login": "dependabot[bot]",
       "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
       "html_url": "https://github.com/apps/dependabot",
-      "contributions": 18
+      "contributions": 19
     },
     {
       "login": "gensecai-dev",
@@ -32,6 +32,12 @@
       "contributions": 8
     },
     {
+      "login": "firstof9",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1105672?v=4",
+      "html_url": "https://github.com/firstof9",
+      "contributions": 4
+    },
+    {
       "login": "github-actions[bot]",
       "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
       "html_url": "https://github.com/apps/github-actions",
@@ -50,15 +56,9 @@
       "contributions": 2
     },
     {
-      "login": "Karibusan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/50850703?v=4",
-      "html_url": "https://github.com/Karibusan",
-      "contributions": 1
-    },
-    {
-      "login": "lwsinclair",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2829939?v=4",
-      "html_url": "https://github.com/lwsinclair",
+      "login": "alokeai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/295793198?v=4",
+      "html_url": "https://github.com/alokeai",
       "contributions": 1
     }
   ],
@@ -71,22 +71,21 @@
     "changelog_url": "https://github.com/gensecaihq/Wazuh-MCP-Server/blob/main/CHANGELOG.md"
   },
   "stats": {
-    "forks": 79,
-    "watchers": 12,
-    "open_issues": 2,
-    "size": 3214,
+    "forks": 80,
+    "watchers": 11,
+    "open_issues": 0,
+    "size": 3779,
     "created_at": "2025-03-13T07:18:47Z",
-    "updated_at": "2026-12-16T09:46:00Z",
-    "pushed_at": "2026-12-11T15:23:45Z",
+    "updated_at": "2026-12-17T20:50:27Z",
+    "pushed_at": "2026-12-18T04:58:38Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": false
   },
   "languages": {
-    "Python": 1046709,
-    "Shell": 77614,
+    "Python": 1120536,
     "Dockerfile": 5168,
-    "Batchfile": 735
+    "Batchfile": 776
   },
-  "updated_at": "2026-12-17T08:20:45.295Z"
+  "updated_at": "2026-12-18T08:01:04.079Z"
 }

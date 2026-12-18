@@ -20,9 +20,21 @@
       "contributions": 1
     },
     {
+      "login": "Mattbusel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/183046053?v=4",
+      "html_url": "https://github.com/Mattbusel",
+      "contributions": 1
+    },
+    {
       "login": "Dhiyaahaq33",
       "avatar_url": "https://avatars.githubusercontent.com/u/139051782?v=4",
       "html_url": "https://github.com/Dhiyaahaq33",
+      "contributions": 1
+    },
+    {
+      "login": "MBK-fr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41642346?v=4",
+      "html_url": "https://github.com/MBK-fr",
       "contributions": 1
     }
   ],
@@ -36,21 +48,21 @@
   "stats": {
     "forks": 198,
     "watchers": 18,
-    "open_issues": 42,
-    "size": 19922879,
+    "open_issues": 40,
+    "size": 20025798,
     "created_at": "2023-07-08T07:32:10Z",
-    "updated_at": "2026-12-16T20:30:21Z",
-    "pushed_at": "2026-12-17T08:02:07Z",
+    "updated_at": "2026-12-17T13:35:34Z",
+    "pushed_at": "2026-12-18T07:58:48Z",
     "has_wiki": true,
     "has_pages": true,
     "has_discussions": true
   },
   "languages": {
-    "Python": 5855102,
+    "Python": 5888976,
     "HTML": 23606,
     "Dockerfile": 4230,
     "JavaScript": 2386,
     "Shell": 576
   },
-  "updated_at": "2026-12-17T08:19:28.600Z"
+  "updated_at": "2026-12-18T07:59:53.242Z"
 }
