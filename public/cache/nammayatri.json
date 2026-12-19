@@ -5,7 +5,7 @@
       "login": "khuzema786",
       "avatar_url": "https://avatars.githubusercontent.com/u/38260510?v=4",
       "html_url": "https://github.com/khuzema786",
-      "contributions": 840
+      "contributions": 841
     },
     {
       "login": "hkmangla",
@@ -17,13 +17,13 @@
       "login": "witcher-shailesh",
       "avatar_url": "https://avatars.githubusercontent.com/u/62455315?v=4",
       "html_url": "https://github.com/witcher-shailesh",
-      "contributions": 479
+      "contributions": 482
     },
     {
       "login": "0utkarsh",
       "avatar_url": "https://avatars.githubusercontent.com/u/33424495?v=4",
       "html_url": "https://github.com/0utkarsh",
-      "contributions": 435
+      "contributions": 436
     },
     {
       "login": "piyushKumar-1",
@@ -70,22 +70,22 @@
     "docs_url": "https://github.com/nammayatri/nammayatri/tree/main/docs"
   },
   "stats": {
-    "forks": 415,
+    "forks": 417,
     "watchers": 16,
-    "open_issues": 1466,
-    "size": 951555,
+    "open_issues": 1465,
+    "size": 952620,
     "created_at": "2023-02-14T09:56:25Z",
-    "updated_at": "2026-12-17T08:14:53Z",
-    "pushed_at": "2026-12-18T07:57:34Z",
+    "updated_at": "2026-12-18T09:12:56Z",
+    "pushed_at": "2026-12-19T06:40:47Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 30732655,
+    "Haskell": 30746917,
     "Python": 1226163,
     "TypeScript": 667442,
-    "Dhall": 295655,
+    "Dhall": 295791,
     "Shell": 240078,
     "Nix": 227850,
     "CSS": 148467,
@@ -95,5 +95,5 @@
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-18T07:59:34.282Z"
+  "updated_at": "2026-12-19T07:42:47.904Z"
 }
