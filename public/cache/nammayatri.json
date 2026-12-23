@@ -11,13 +11,13 @@
       "login": "hkmangla",
       "avatar_url": "https://avatars.githubusercontent.com/u/15854798?v=4",
       "html_url": "https://github.com/hkmangla",
-      "contributions": 754
+      "contributions": 756
     },
     {
       "login": "witcher-shailesh",
       "avatar_url": "https://avatars.githubusercontent.com/u/62455315?v=4",
       "html_url": "https://github.com/witcher-shailesh",
-      "contributions": 482
+      "contributions": 483
     },
     {
       "login": "0utkarsh",
@@ -70,19 +70,19 @@
     "docs_url": "https://github.com/nammayatri/nammayatri/tree/main/docs"
   },
   "stats": {
-    "forks": 417,
+    "forks": 418,
     "watchers": 16,
     "open_issues": 1468,
-    "size": 955109,
+    "size": 955698,
     "created_at": "2023-02-14T09:56:25Z",
     "updated_at": "2026-12-21T19:58:45Z",
-    "pushed_at": "2026-12-22T08:36:47Z",
+    "pushed_at": "2026-12-23T08:35:54Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 30874964,
+    "Haskell": 31022550,
     "Python": 1232589,
     "TypeScript": 667442,
     "Dhall": 295890,
@@ -95,5 +95,5 @@
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-22T08:43:11.734Z"
+  "updated_at": "2026-12-23T08:38:42.840Z"
 }
