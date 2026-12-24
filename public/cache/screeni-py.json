@@ -5,7 +5,7 @@
       "login": "pranjal-joshi",
       "avatar_url": "https://avatars.githubusercontent.com/u/6128978?v=4",
       "html_url": "https://github.com/pranjal-joshi",
-      "contributions": 372
+      "contributions": 386
     },
     {
       "login": "swarpatel23",
@@ -44,22 +44,23 @@
   },
   "documentation": {},
   "stats": {
-    "forks": 249,
+    "forks": 250,
     "watchers": 27,
-    "open_issues": 12,
-    "size": 828803,
+    "open_issues": 11,
+    "size": 832316,
     "created_at": "2021-04-03T11:22:35Z",
     "updated_at": "2026-12-15T10:14:32Z",
-    "pushed_at": "2026-09-07T10:01:24Z",
+    "pushed_at": "2026-12-24T05:44:24Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Python": 367686,
+    "Python": 619154,
+    "Shell": 2921,
     "Dockerfile": 2388,
-    "Makefile": 652,
-    "Shell": 633
+    "Batchfile": 867,
+    "Makefile": 652
   },
-  "updated_at": "2026-12-23T08:39:36.446Z"
+  "updated_at": "2026-12-24T08:39:21.938Z"
 }
