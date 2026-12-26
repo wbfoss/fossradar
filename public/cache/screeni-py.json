@@ -45,11 +45,11 @@
   "documentation": {},
   "stats": {
     "forks": 250,
-    "watchers": 27,
+    "watchers": 26,
     "open_issues": 12,
     "size": 832789,
     "created_at": "2021-04-03T11:22:35Z",
-    "updated_at": "2026-12-15T10:14:32Z",
+    "updated_at": "2026-12-25T19:27:16Z",
     "pushed_at": "2026-12-24T17:56:51Z",
     "has_wiki": true,
     "has_pages": false,
@@ -62,5 +62,5 @@
     "Batchfile": 867,
     "Makefile": 652
   },
-  "updated_at": "2026-12-25T08:53:30.010Z"
+  "updated_at": "2026-12-26T08:31:05.928Z"
 }
