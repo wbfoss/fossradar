@@ -5,7 +5,7 @@
       "login": "wbfossadmin",
       "avatar_url": "https://avatars.githubusercontent.com/u/204844381?v=4",
       "html_url": "https://github.com/wbfossadmin",
-      "contributions": 571
+      "contributions": 572
     },
     {
       "login": "dependabot[bot]",
@@ -40,13 +40,13 @@
     "docs_url": "https://github.com/wbfoss/fossradar/tree/main/docs"
   },
   "stats": {
-    "forks": 14,
+    "forks": 13,
     "watchers": 1,
-    "open_issues": 18,
-    "size": 3231,
+    "open_issues": 16,
+    "size": 3242,
     "created_at": "2025-11-09T05:40:32Z",
     "updated_at": "2026-11-12T10:41:15Z",
-    "pushed_at": "2026-12-25T08:54:23Z",
+    "pushed_at": "2026-12-26T08:31:56Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": true
@@ -56,5 +56,5 @@
     "CSS": 1342,
     "JavaScript": 561
   },
-  "updated_at": "2026-12-26T08:29:14.026Z"
+  "updated_at": "2026-12-27T08:34:56.505Z"
 }

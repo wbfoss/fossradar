@@ -72,17 +72,17 @@
   "stats": {
     "forks": 420,
     "watchers": 16,
-    "open_issues": 1481,
-    "size": 957672,
+    "open_issues": 1478,
+    "size": 957161,
     "created_at": "2023-02-14T09:56:25Z",
     "updated_at": "2026-12-26T05:57:04Z",
-    "pushed_at": "2026-12-26T04:00:57Z",
+    "pushed_at": "2026-12-27T04:56:21Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 31666479,
+    "Haskell": 31670793,
     "Python": 1241726,
     "TypeScript": 668587,
     "Shell": 475558,
@@ -95,5 +95,5 @@
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-26T08:30:17.352Z"
+  "updated_at": "2026-12-27T08:35:52.117Z"
 }
