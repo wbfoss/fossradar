@@ -11,7 +11,7 @@
       "login": "dependabot[bot]",
       "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
       "html_url": "https://github.com/apps/dependabot",
-      "contributions": 19
+      "contributions": 21
     },
     {
       "login": "gensecai-dev",
@@ -32,33 +32,33 @@
       "contributions": 8
     },
     {
+      "login": "ebubekirrcihangirr6060",
+      "avatar_url": "https://avatars.githubusercontent.com/u/234452693?v=4",
+      "html_url": "https://github.com/ebubekirrcihangirr6060",
+      "contributions": 6
+    },
+    {
+      "login": "github-actions[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "html_url": "https://github.com/apps/github-actions",
+      "contributions": 5
+    },
+    {
       "login": "firstof9",
       "avatar_url": "https://avatars.githubusercontent.com/u/1105672?v=4",
       "html_url": "https://github.com/firstof9",
       "contributions": 4
     },
     {
-      "login": "github-actions[bot]",
-      "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "html_url": "https://github.com/apps/github-actions",
-      "contributions": 4
-    },
-    {
-      "login": "AAD0098",
-      "avatar_url": "https://avatars.githubusercontent.com/u/221420511?v=4",
-      "html_url": "https://github.com/AAD0098",
+      "login": "Sultanast01",
+      "avatar_url": "https://avatars.githubusercontent.com/u/173893361?v=4",
+      "html_url": "https://github.com/Sultanast01",
       "contributions": 2
     },
     {
-      "login": "blackwell-systems",
-      "avatar_url": "https://avatars.githubusercontent.com/u/236632453?v=4",
-      "html_url": "https://github.com/blackwell-systems",
-      "contributions": 2
-    },
-    {
-      "login": "shreyanshverma7",
-      "avatar_url": "https://avatars.githubusercontent.com/u/80683893?v=4",
-      "html_url": "https://github.com/shreyanshverma7",
+      "login": "andrzej-piotrowski-pl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/238997101?v=4",
+      "html_url": "https://github.com/andrzej-piotrowski-pl",
       "contributions": 2
     }
   ],
@@ -71,21 +71,21 @@
     "changelog_url": "https://github.com/gensecaihq/Wazuh-MCP-Server/blob/main/CHANGELOG.md"
   },
   "stats": {
-    "forks": 85,
+    "forks": 86,
     "watchers": 11,
     "open_issues": 10,
-    "size": 4415,
+    "size": 3870,
     "created_at": "2025-03-13T07:18:47Z",
     "updated_at": "2026-12-26T20:38:05Z",
-    "pushed_at": "2026-12-27T04:27:48Z",
+    "pushed_at": "2026-12-28T08:31:23Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Python": 1455436,
+    "Python": 1461315,
     "Dockerfile": 6310,
     "Batchfile": 776
   },
-  "updated_at": "2026-12-27T08:37:11.475Z"
+  "updated_at": "2026-12-28T09:39:59.987Z"
 }
