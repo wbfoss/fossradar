@@ -5,7 +5,7 @@
       "login": "alokemajumder",
       "avatar_url": "https://avatars.githubusercontent.com/u/26596583?v=4",
       "html_url": "https://github.com/alokemajumder",
-      "contributions": 334
+      "contributions": 371
     },
     {
       "login": "dependabot[bot]",
@@ -20,6 +20,12 @@
       "contributions": 18
     },
     {
+      "login": "ebubekirrcihangirr6060",
+      "avatar_url": "https://avatars.githubusercontent.com/u/234452693?v=4",
+      "html_url": "https://github.com/ebubekirrcihangirr6060",
+      "contributions": 10
+    },
+    {
       "login": "aiunmukto",
       "avatar_url": "https://avatars.githubusercontent.com/u/168073636?v=4",
       "html_url": "https://github.com/aiunmukto",
@@ -30,12 +36,6 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/610778?v=4",
       "html_url": "https://github.com/markeclaudio",
       "contributions": 8
-    },
-    {
-      "login": "ebubekirrcihangirr6060",
-      "avatar_url": "https://avatars.githubusercontent.com/u/234452693?v=4",
-      "html_url": "https://github.com/ebubekirrcihangirr6060",
-      "contributions": 6
     },
     {
       "login": "github-actions[bot]",
@@ -50,15 +50,15 @@
       "contributions": 4
     },
     {
-      "login": "Sultanast01",
-      "avatar_url": "https://avatars.githubusercontent.com/u/173893361?v=4",
-      "html_url": "https://github.com/Sultanast01",
+      "login": "AAD0098",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221420511?v=4",
+      "html_url": "https://github.com/AAD0098",
       "contributions": 2
     },
     {
-      "login": "andrzej-piotrowski-pl",
-      "avatar_url": "https://avatars.githubusercontent.com/u/238997101?v=4",
-      "html_url": "https://github.com/andrzej-piotrowski-pl",
+      "login": "blackwell-systems",
+      "avatar_url": "https://avatars.githubusercontent.com/u/236632453?v=4",
+      "html_url": "https://github.com/blackwell-systems",
       "contributions": 2
     }
   ],
@@ -72,20 +72,20 @@
   },
   "stats": {
     "forks": 86,
-    "watchers": 11,
-    "open_issues": 10,
-    "size": 3870,
+    "watchers": 10,
+    "open_issues": 8,
+    "size": 6322,
     "created_at": "2025-03-13T07:18:47Z",
-    "updated_at": "2026-12-26T20:38:05Z",
-    "pushed_at": "2026-12-28T08:31:23Z",
+    "updated_at": "2026-12-28T17:24:39Z",
+    "pushed_at": "2026-12-28T18:57:03Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Python": 1461315,
+    "Python": 2052328,
     "Dockerfile": 6310,
     "Batchfile": 776
   },
-  "updated_at": "2026-12-28T09:39:59.987Z"
+  "updated_at": "2026-12-29T09:24:09.992Z"
 }

@@ -5,7 +5,7 @@
       "login": "AnkanSaha",
       "avatar_url": "https://avatars.githubusercontent.com/u/93839804?v=4",
       "html_url": "https://github.com/AnkanSaha",
-      "contributions": 1759
+      "contributions": 1836
     },
     {
       "login": "deepsource-autofix[bot]",
@@ -47,23 +47,23 @@
     "forks": 7,
     "watchers": 1,
     "open_issues": 0,
-    "size": 8467,
+    "size": 8901,
     "created_at": "2024-09-30T18:50:58Z",
     "updated_at": "2026-11-17T06:55:10Z",
-    "pushed_at": "2026-12-27T22:45:16Z",
+    "pushed_at": "2026-12-29T03:34:06Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "TypeScript": 1692208,
-    "JavaScript": 1349243,
-    "Go": 133570,
-    "Shell": 47146,
+    "TypeScript": 2689725,
+    "Go": 134359,
+    "Shell": 46721,
     "HTML": 21779,
-    "CSS": 16754,
-    "PowerShell": 14145,
+    "CSS": 19138,
+    "PowerShell": 13514,
+    "JavaScript": 8193,
     "Dockerfile": 2158
   },
-  "updated_at": "2026-12-28T09:36:40.709Z"
+  "updated_at": "2026-12-29T09:20:50.923Z"
 }

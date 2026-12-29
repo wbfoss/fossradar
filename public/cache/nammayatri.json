@@ -11,7 +11,7 @@
       "login": "hkmangla",
       "avatar_url": "https://avatars.githubusercontent.com/u/15854798?v=4",
       "html_url": "https://github.com/hkmangla",
-      "contributions": 756
+      "contributions": 757
     },
     {
       "login": "witcher-shailesh",
@@ -29,7 +29,7 @@
       "login": "piyushKumar-1",
       "avatar_url": "https://avatars.githubusercontent.com/u/54761970?v=4",
       "html_url": "https://github.com/piyushKumar-1",
-      "contributions": 371
+      "contributions": 372
     },
     {
       "login": "vijaygupta18",
@@ -72,21 +72,21 @@
   "stats": {
     "forks": 421,
     "watchers": 16,
-    "open_issues": 1491,
-    "size": 958279,
+    "open_issues": 1488,
+    "size": 960289,
     "created_at": "2023-02-14T09:56:25Z",
-    "updated_at": "2026-12-27T13:54:03Z",
-    "pushed_at": "2026-12-28T09:32:19Z",
+    "updated_at": "2026-12-29T07:45:25Z",
+    "pushed_at": "2026-12-29T09:16:17Z",
     "has_wiki": true,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Haskell": 31683963,
+    "Haskell": 31810349,
     "Python": 1241726,
     "TypeScript": 668587,
     "Shell": 475558,
-    "Dhall": 295750,
+    "Dhall": 296230,
     "Nix": 228115,
     "CSS": 148467,
     "HTML": 143463,
@@ -95,5 +95,5 @@
     "Dockerfile": 3061,
     "Go Template": 185
   },
-  "updated_at": "2026-12-28T09:38:26.881Z"
+  "updated_at": "2026-12-29T09:22:36.944Z"
 }
