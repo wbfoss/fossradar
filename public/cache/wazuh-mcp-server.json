@@ -5,7 +5,7 @@
       "login": "alokemajumder",
       "avatar_url": "https://avatars.githubusercontent.com/u/26596583?v=4",
       "html_url": "https://github.com/alokemajumder",
-      "contributions": 371
+      "contributions": 378
     },
     {
       "login": "dependabot[bot]",
@@ -71,21 +71,21 @@
     "changelog_url": "https://github.com/gensecaihq/Wazuh-MCP-Server/blob/main/CHANGELOG.md"
   },
   "stats": {
-    "forks": 86,
+    "forks": 88,
     "watchers": 10,
-    "open_issues": 8,
-    "size": 6322,
+    "open_issues": 11,
+    "size": 6541,
     "created_at": "2025-03-13T07:18:47Z",
-    "updated_at": "2026-12-28T17:24:39Z",
-    "pushed_at": "2026-12-28T18:57:03Z",
+    "updated_at": "2026-12-29T14:58:21Z",
+    "pushed_at": "2026-12-29T10:53:19Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Python": 2052328,
+    "Python": 2085534,
     "Dockerfile": 6310,
     "Batchfile": 776
   },
-  "updated_at": "2026-12-29T09:24:09.992Z"
+  "updated_at": "2026-12-30T09:13:43.850Z"
 }
