@@ -5,7 +5,7 @@
       "login": "alokemajumder",
       "avatar_url": "https://avatars.githubusercontent.com/u/26596583?v=4",
       "html_url": "https://github.com/alokemajumder",
-      "contributions": 378
+      "contributions": 400
     },
     {
       "login": "dependabot[bot]",
@@ -23,7 +23,7 @@
       "login": "ebubekirrcihangirr6060",
       "avatar_url": "https://avatars.githubusercontent.com/u/234452693?v=4",
       "html_url": "https://github.com/ebubekirrcihangirr6060",
-      "contributions": 10
+      "contributions": 11
     },
     {
       "login": "aiunmukto",
@@ -50,15 +50,15 @@
       "contributions": 4
     },
     {
+      "login": "nabeelbaghoor",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60441195?v=4",
+      "html_url": "https://github.com/nabeelbaghoor",
+      "contributions": 3
+    },
+    {
       "login": "AAD0098",
       "avatar_url": "https://avatars.githubusercontent.com/u/221420511?v=4",
       "html_url": "https://github.com/AAD0098",
-      "contributions": 2
-    },
-    {
-      "login": "blackwell-systems",
-      "avatar_url": "https://avatars.githubusercontent.com/u/236632453?v=4",
-      "html_url": "https://github.com/blackwell-systems",
       "contributions": 2
     }
   ],
@@ -71,21 +71,21 @@
     "changelog_url": "https://github.com/gensecaihq/Wazuh-MCP-Server/blob/main/CHANGELOG.md"
   },
   "stats": {
-    "forks": 88,
-    "watchers": 10,
-    "open_issues": 11,
-    "size": 6541,
+    "forks": 90,
+    "watchers": 9,
+    "open_issues": 4,
+    "size": 5580,
     "created_at": "2025-03-13T07:18:47Z",
-    "updated_at": "2026-12-29T14:58:21Z",
-    "pushed_at": "2026-12-29T10:53:19Z",
+    "updated_at": "2026-12-30T17:29:54Z",
+    "pushed_at": "2026-12-30T17:17:16Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": true
   },
   "languages": {
-    "Python": 2085534,
+    "Python": 2339564,
     "Dockerfile": 6310,
     "Batchfile": 776
   },
-  "updated_at": "2026-12-30T09:13:43.850Z"
+  "updated_at": "2026-12-31T09:13:17.396Z"
 }
