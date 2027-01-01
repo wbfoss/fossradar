@@ -71,13 +71,13 @@
     "changelog_url": "https://github.com/gensecaihq/Shai-Hulud-2.0-Detector/blob/main/CHANGELOG.md"
   },
   "stats": {
-    "forks": 33,
+    "forks": 34,
     "watchers": 7,
-    "open_issues": 1,
-    "size": 7728,
+    "open_issues": 2,
+    "size": 7805,
     "created_at": "2025-11-24T19:19:09Z",
     "updated_at": "2026-12-24T19:00:21Z",
-    "pushed_at": "2026-12-31T04:12:07Z",
+    "pushed_at": "2027-01-01T04:30:25Z",
     "has_wiki": false,
     "has_pages": false,
     "has_discussions": true
@@ -86,5 +86,5 @@
     "TypeScript": 131806,
     "JavaScript": 9894
   },
-  "updated_at": "2026-12-31T09:12:43.092Z"
+  "updated_at": "2027-01-01T09:36:54.654Z"
 }
